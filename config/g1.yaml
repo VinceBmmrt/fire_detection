@@ -1,0 +1,12 @@
+camera:
+  source: 2
+  backend: opencv
+
+model:
+  device: cuda
+
+display:
+  show_window: false
+
+logging:
+  level: WARNING
